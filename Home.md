@@ -1,0 +1,5 @@
+Welcome to the tamb_gourmet_map_api wiki!
+
+
+googleスプレッドシートから取得
+slackのグルメチャンネルでぐるなびとかのURLを貼った場合に取得する
